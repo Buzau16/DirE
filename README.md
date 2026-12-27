@@ -18,9 +18,9 @@ DirE provides an interactive command-line interface that simplifies directory en
 | Tool | Status |
 | --- | --- |
 | Gobuster | Supported |
-| Feroxbuster | Planned |
-| FFUF | Planned |
-| DIRB | Planned |
+| Feroxbuster | Supported|
+| FFUF | Could not work correctly! |
+| DIRB | Supported |
 
 ## Requirements
 
@@ -57,7 +57,7 @@ python3 dire.py
 - [x] Wordlist discovery
 - [x] Interactive selection menus
 - [x] Gobuster integration
-- [ ] Support for multiple enumeration tools
+- [x] Support for multiple enumeration tools
 - [ ] Directory path autocompletion
 - [ ] Interactive directory navigation
 - [ ] Recursive enumeration

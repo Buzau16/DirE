@@ -87,10 +87,26 @@ def run_enumeration(tool, url, wordlist):
     match tool:
         case "gobuster":
             subprocess.run(["gobuster",
-                            "dir",
-                            "--url", f"{url}",
-                            "--wordlist", f"{wordlist}"
-                            ])
+                "dir",
+                "--url", f"{url}",
+                "--wordlist", f"{wordlist}"
+            ])
+        case "feroxbuster":
+            subprocess.run(["feroxbuster",
+                "-u", f"{url}",
+                "-w", f"{wordlist}"])
+        case "ffuf":
+            subprocess.run([
+                "ffuf",
+                "-w", f"{wordlist}",
+                "-u", f"{url}"
+            ])
+        case "dirb":
+            subprocess.run([
+                "dirb",
+                f"{url}",
+                f"{wordlist}"
+            ])
 
 
 
