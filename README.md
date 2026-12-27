@@ -20,7 +20,6 @@ DirE provides an interactive command-line interface that simplifies directory en
 | Gobuster | Supported |
 | Feroxbuster | Planned |
 | FFUF | Planned |
-| Dirsearch | Planned |
 | DIRB | Planned |
 
 ## Requirements

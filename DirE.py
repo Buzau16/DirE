@@ -9,7 +9,10 @@ RED   = "\033[91m"
 RESET = "\033[0m"
 
 SUPPORTED_TOOLS = [
-    "gobuster"
+    "gobuster",
+    "feroxbuster",
+    "ffuf",
+    "dirb"
 ]
 
 
